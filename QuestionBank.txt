@@ -216,6 +216,7 @@ Here is your consolidated, deduplicated C++ Interview Question Bank, organized *
 13. What is the difference between source compatibility, API compatibility, and ABI compatibility?
 14. Why can passing STL objects across DLL/shared-library boundaries cause crashes, and how do you design an ABI-stable C++ library interface?
 15. On Linux, how do virtual memory, `fork()`/`exec()`, signals, user space vs. kernel space, and IPC mechanisms (pipes, shared memory, message queues) work?
+16. What is priority inversion in operating systems, and how do priority inheritance and priority ceiling protocols prevent it?
 
 ---
 
