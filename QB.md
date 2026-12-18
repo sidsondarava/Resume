@@ -1,4 +1,21 @@
-Here is your consolidated, deduplicated C++ Interview Question Bank, organized **Topic-wise** and structured **Level-wise** (Basic → Intermediate → Advanced) within each topic. Every duplicate across your `.odt` file and pasted list has been merged into a single clear, precise question.
+# C++ Interview Question Bank
+
+A consolidated, deduplicated question bank organized by topic and difficulty level.
+
+---
+
+## Table of Contents
+
+1. [C++ Fundamentals & OOP](#1-c-fundamentals--object-oriented-programming-oop)
+2. [Memory Management, Pointers & Resource Ownership](#2-memory-management-pointers--resource-ownership)
+3. [Modern C++ & Template Metaprogramming](#3-modern-c--template-metaprogramming)
+4. [STL Containers, Iterators & Algorithms](#4-stl-containers-iterators--algorithms)
+5. [Multithreading & Concurrency](#5-multithreading--concurrency)
+6. [Design Patterns & Software Architecture](#6-design-patterns--software-architecture)
+7. [Hands-On Coding & System Implementation](#7-hands-on-coding--system-implementation)
+8. [Debugging, Performance, Build Toolchain & OS Internals](#8-debugging-performance-build-toolchain--os-internals)
+9. [Windows Platform: Win32 API, MFC & COM](#9-windows-platform-win32-api-mfc--com-role-specific)
+10. [Behavioral & Project Readiness](#10-behavioral--project-readiness)
 
 ---
 
@@ -246,4 +263,4 @@ Here is your consolidated, deduplicated C++ Interview Question Bank, organized *
 ## 10. Behavioral & Project Readiness
 
 1. **Git & Version Control:** Explain your daily Git workflow (branching, rebasing vs. merging, resolving conflicts, `git bisect`, `cherry-pick`, `stash`).
-2. **Project Architecture & Ownership:** Walk through a recent C++ system you designed or maintained—your role, key architectural trade-offs, concurrency or memory challenges you solved, and measurable performance/reliability impact.[cite: 1]
+2. **Project Architecture & Ownership:** Walk through a recent C++ system you designed or maintained—your role, key architectural trade-offs, concurrency or memory challenges you solved, and measurable performance/reliability impact.
